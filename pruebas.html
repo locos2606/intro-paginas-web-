@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Primera Página</title>
+  <style>
+    body {
+      background-color: #f0f8ff;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #333;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #2e8b57;
+      font-size: 2.5em;
+    }
+
+    p {
+      font-size: 1.2em;
+      color: #444;
+    }
+
+    a {
+      display: inline-block;
+      margin: 10px 0;
+      font-size: 1.1em;
+      color: #1e90ff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    img {
+      width: 200px;
+      height: auto;
+      border-radius: 50%;
+      margin-top: 15px;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 1em;
+      background-color: #2e8b57;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #1c5f3d;
+    }
+
+    #mensaje {
+      margin-top: 20px;
+      font-size: 1.3em;
+      color: #d2691e;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>David Giron Acosta </h1>
+  <p>Estudiante de Ingeniería de Sistemas apasionado por el desarrollo web y la tecnología.</p>
+  <a href="https://github.com/locos2606" target="_blank">Visita mi GitHub</a>
+  <br>
+  <img src="https://clinicalaveterinaria.it/wp-content/uploads/2023/11/giornata-gatti-nero.jpg" alt="Foto de perfil">
+  <br>
+  <button onclick="mostrarMensaje()">Haz clic aquí</button>
+
+  <!-- Contenedor donde se mostrará el mensaje -->
+  <div id="mensaje"></div>
+
+  <script>
+    function mostrarMensaje() {
+      console.log("Hola Mundo desde JavaScript");
+      document.getElementById("mensaje").innerText = "Hola Mundo desde JavaScript";
+    }
+  </script>
+</body>
+</html>
